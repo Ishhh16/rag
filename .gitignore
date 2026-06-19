@@ -1,0 +1,5 @@
+venv/
+.env
+vectordb/
+__pycache__/
+logs.csv
