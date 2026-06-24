@@ -9,7 +9,8 @@ def log_interaction(
     answer,
     similarity,
     status,
-    correction_used
+    correction_used,
+    sources
 ):
 
     file_exists = os.path.isfile(LOG_FILE)
@@ -31,7 +32,8 @@ def log_interaction(
                 "answer",
                 "similarity",
                 "status",
-                "correction_used"
+                "correction_used",
+                "sources"
             ])
 
         writer.writerow([
@@ -40,5 +42,6 @@ def log_interaction(
             answer,
             similarity,
             status,
-            correction_used
+            correction_used,
+            sources
         ])
