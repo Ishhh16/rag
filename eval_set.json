@@ -1,0 +1,94 @@
+[
+  {
+    "question": "What maintenance is a divorced Muslim woman entitled to receive from her former husband?",
+    "expected_sources": ["198625.pdf"]
+  },
+  {
+    "question": "What is the iddat period for a divorced Muslim woman?",
+    "expected_sources": ["198625.pdf"]
+  },
+  {
+    "question": "What counts as indecent representation of women under Indian law?",
+    "expected_sources": ["198660.pdf"]
+  },
+  {
+    "question": "Is it illegal to publish an advertisement showing women in an indecent manner?",
+    "expected_sources": ["198660.pdf"]
+  },
+  {
+    "question": "What jurisdiction do special criminal courts have over Union List matters?",
+    "expected_sources": ["A1950-18.pdf"]
+  },
+  {
+    "question": "When was the Special Criminal Courts Ordinance of 1950 repealed?",
+    "expected_sources": ["A1950-18.pdf"]
+  },
+  {
+    "question": "When can an appeal be made to the Supreme Court after a High Court reverses an acquittal?",
+    "expected_sources": ["A1970-28.pdf"]
+  },
+  {
+    "question": "Which act enlarged the Supreme Court's appellate jurisdiction in criminal matters?",
+    "expected_sources": ["A1970-28.pdf"]
+  },
+  {
+    "question": "Does the limitation period under the Code of Criminal Procedure apply to economic offences like income tax violations?",
+    "expected_sources": ["A1974-12.pdf"]
+  },
+  {
+    "question": "Which chapter of the Code of Criminal Procedure does not apply to economic offences?",
+    "expected_sources": ["A1974-12.pdf"]
+  },
+  {
+    "question": "What is the punishment for international criminal responsibility under the Anti-Apartheid Act?",
+    "expected_sources": ["A1981-48.pdf"]
+  },
+  {
+    "question": "Which international convention does the Anti-Apartheid Act give effect to?",
+    "expected_sources": ["A1981-48.pdf"]
+  },
+  {
+    "question": "What kinds of measurements can be taken from a convict for identification purposes?",
+    "expected_sources": ["A2022-11.pdf"]
+  },
+  {
+    "question": "Who can direct a person to give fingerprint or biological samples under the 2022 identification law?",
+    "expected_sources": ["A2022-11.pdf"]
+  },
+  {
+    "question": "What is the definition of dowry under Indian law?",
+    "expected_sources": ["a1961-28.pdf"]
+  },
+  {
+    "question": "What is the penalty for demanding dowry?",
+    "expected_sources": ["a1961-28.pdf"]
+  },
+  {
+    "question": "What is the punishment for hijacking an aircraft?",
+    "expected_sources": ["a2016-30.pdf"]
+  },
+  {
+    "question": "Which international convention does the Anti-Hijacking Act give effect to?",
+    "expected_sources": ["a2016-30.pdf"]
+  },
+  {
+    "question": "If a company commits an offence under this law, who can be held personally liable for it?",
+    "expected_sources": ["198660.pdf", "A1981-48.pdf"],
+    "note": "Nearly identical 'offences by companies' boilerplate appears in both acts"
+  },
+  {
+    "question": "Can a person be prosecuted under this Act without the Central Government's prior sanction?",
+    "expected_sources": ["A1981-48.pdf", "a2016-30.pdf"],
+    "note": "Both acts have a near-identical 'previous sanction for prosecution' clause"
+  },
+  {
+    "question": "How does this Act treat offences for the purposes of the Extradition Act, 1962?",
+    "expected_sources": ["A1981-48.pdf", "a2016-30.pdf"],
+    "note": "Both acts reference the Extradition Act, 1962 (34 of 1962) in near-identical wording"
+  },
+  {
+    "question": "How does this law define who counts as a Magistrate?",
+    "expected_sources": ["198625.pdf", "A2022-11.pdf"],
+    "note": "Both acts independently define 'Magistrate' in their definitions section"
+  }
+]

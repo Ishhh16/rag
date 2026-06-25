@@ -1,6 +1,8 @@
 from sentence_transformers import SentenceTransformer
 import chromadb
 
+QUERY_INSTRUCTION = "Represent this sentence for searching relevant passages: "
+
 # Load embedding model
 model = SentenceTransformer(
     "BAAI/bge-small-en-v1.5"
@@ -22,12 +24,15 @@ while True:
     if query.lower() == "exit":
         break
 
-    query_embedding = model.encode(query)
+    query_embedding = model.encode(QUERY_INSTRUCTION + query)
 
     results = collection.query(
         query_embeddings=[query_embedding.tolist()],
         n_results=3
     )
+
+    print("\nMETADATA:")
+    print(results["metadatas"])
 
     print("\nTop Retrieved Chunks:\n")
 
